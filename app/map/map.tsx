@@ -14,15 +14,17 @@ export function Map() {
                     url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
                 />
                 {
-                    markers.map(entry => <Marker position={ entry.position }>
+                    markers.map(entry => <Marker position={ entry.position } icon={ new Icon({ iconUrl: `icons/${entry.icon}`, popupAnchor: [0, -30]})}>
                         <Popup>
-                        { entry.info.map(info =>
-                            <>
-                                { info.description }<br /><br />
-                                <hr />
-                                <em>{ info.author }</em><br /><br />
-                            </>
-                        )}
+                            <strong>{ entry.title }</strong><br />
+                            <hr /><br />
+                            { entry.info.map(info =>
+                                <>
+                                    { info.description }<br /><br />
+                                    <hr />
+                                    <em>{ info.author }</em><br /><br />
+                                </>
+                            )}
                         </Popup>
                     </Marker>)
                 }
