@@ -1,18 +1,22 @@
-# Welcome to React Router!
+# Project Readme
 
-A modern, production-ready template for building full-stack React applications using React Router.
+The main focus right now is to have the map up and running. To contribute pins to the map:
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+- Open /app/map/markers.json
+- Add your location to the array, following the existing structure.
+  - Position is the latitude and longitude of the location. You can find this on another map service.
+  - Title is the name of the location.
+  - Icon is the marker that appears on the map.
+  - Info contains an array of text to appear in the popup when the marker is clicked.
+  - A location must have at least one info entry, but can have more.
+  - Info contains description and author.
+  - All fields are manditory.
+- If your location is already there, add another entry to the info of that location instead of duplicating it.
+- Open /public/icons
+- Select an icon and add its filename to your location or
+- Upload a new icon.
 
-## Features
-
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
+# Dependencies' Readme
 
 ## Getting Started
 
@@ -77,11 +81,5 @@ Make sure to deploy the output of `npm run build`
 │   ├── client/    # Static assets
 │   └── server/    # Server-side code
 ```
-
-## Styling
-
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
-
----
 
 Built with ❤️ using React Router.

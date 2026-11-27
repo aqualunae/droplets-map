@@ -14,7 +14,7 @@ export function Map() {
                     url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
                 />
                 {
-                    markers.map(entry => <Marker position={ entry.position } icon={ new Icon({ iconUrl: `icons/${entry.icon}`, popupAnchor: [0, -30]})}>
+                    markers.map(entry => <Marker position={ entry.position } icon={ new Icon({ iconUrl: `icons/${entry.icon}`, popupAnchor: [0, -30], iconSize: [40, 40] })}>
                         <Popup>
                             <strong>{ entry.title }</strong><br />
                             <hr /><br />
